@@ -21,7 +21,7 @@ const AboutSection = () => {
                 <div className="relative aspect-[4/5] rounded-2xl overflow-hidden border-2 border-border group-hover:border-primary/50 transition-all duration-500 shadow-card group-hover:shadow-glow">
                   <img
                     src={radibProfile}
-                    alt="Radib Bhuyian - AI Automation Architect"
+                    alt="Radib Bhuyian - AI Automation Expert"
                     className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
                   />
 
@@ -31,7 +31,7 @@ const AboutSection = () => {
                   {/* Name overlay */}
                   <div className="absolute bottom-0 left-0 right-0 p-6">
                     <p className="text-primary font-medium text-sm uppercase tracking-wider mb-1">
-                      AI Automation Architect
+                      AI Automation Expert & Vibe Coder
                     </p>
                     <h3 className="text-2xl font-bold text-foreground">
                       Radib Bhuyian
@@ -57,29 +57,34 @@ const AboutSection = () => {
                 Hi, I'm <span className="text-gradient">Radib</span>
               </h2>
 
-              <p className="text-xl text-foreground/90 mb-6">
-                Founder & CEO at Atozen X | AI Automation Architect | Workflow Systems Specialist
+              {/* Professional About Text */}
+              <p className="text-xl text-foreground/90 mb-6 space-y-2">
+                <span className="block font-semibold">
+                  Founder & CEO at <span className="text-gradient">Atozen X</span>
+                </span>
+                <span className="block font-medium">
+                  <span className="text-primary">AI Automation Expert & Vibe Coder</span>
+                </span>
+                <span className="block">
+                  Making businesses run on <span className="text-gradient">autopilot 📈</span> with <span className="text-primary">n8n Workflows</span>
+                </span>
               </p>
 
               <div className="space-y-4 text-muted-foreground text-lg leading-relaxed">
                 <p>
-                  I help businesses eliminate repetitive tasks, reduce operational costs, 
-                  and scale faster by implementing structured AI-powered automation systems.
+                  I help businesses save time, reduce manual work, and grow faster by automating daily and repeated tasks using AI.
                 </p>
 
                 <p>
-                  From complete workflow architecture to optimizing individual business processes, 
-                  I design and deploy reliable automation infrastructures using tools like n8n, 
-                  API integrations, and scalable backend logic.
+                  I build simple and smart automation systems that make business work easier, faster, and more organized. You can hire me to automate full workflows or small business processes.
                 </p>
 
                 <p>
-                  My goal is to transform manual operations into intelligent, self-running systems 
-                  that increase efficiency, clarity, and long-term growth.
+                  With real experience in AI automation, I help your business work smarter and scale with confidence.
                 </p>
 
                 <p className="text-foreground font-medium">
-                  Agency Website:{" "}
+                  Our Agency Website:{" "}
                   <a
                     href="https://atozenx.vercel.app/"
                     target="_blank"
@@ -122,4 +127,3 @@ const AboutSection = () => {
 };
 
 export default AboutSection;
-
